@@ -559,11 +559,17 @@
                 "cellpose_version": {
                     "type": ["integer", "string"],
                     "enum": [3, 4, "3", "4"],
-                    "description": "Cellpose major version (3 or 4). Defaults to Cellpose v3. The 'gpu' profile selects the pytorch/CUDA image of the chosen version."
+                    "description": "Cellpose major version (3 or 4). Defaults to Cellpose v3. `use_gpu` selects the pytorch/CUDA image of the chosen version."
                 },
                 "cellpose_kwargs": {
                     "type": "string",
                     "description": "Additional cellpose parameters as a python dict string"
+                },
+                "use_gpu": {
+                    "type": "boolean",
+                    "description": "Run Cellpose on a GPU: use the pytorch/CUDA image, request an accelerator and pass `gpu` to Cellpose. The `gpu` profile sets it.",
+                    "help_text": "For platforms that cannot choose a profile per run, such as AWS Batch launchers that only pass parameters.",
+                    "fa_icon": "fas fa-microchip"
                 }
             },
             "fa_icon": "fas fa-tools"
