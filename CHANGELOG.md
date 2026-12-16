@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Add a `use_gpu` parameter, set by the `gpu` profile, so Cellpose can run on a GPU where a profile cannot be chosen per run
+- Add a `cellpose_use_gpu` parameter, set by the `gpu` profile, so Cellpose can run on a GPU where a profile cannot be chosen per run
 
 ## v1.0.2 - [2026-10-03]
 
