@@ -3,6 +3,12 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## dev
+
+### Added
+
+- Write the polygon shapes of the SpatialData output as spatially indexed GeoParquet (Hilbert-sorted rows, a `covering` bbox column and small row groups), so viewers can read the cells in a region without downloading every boundary
+
 ## v1.0.2 - [2026-10-03]
 
 ### Added
