@@ -564,6 +564,12 @@
                 "cellpose_kwargs": {
                     "type": "string",
                     "description": "Additional cellpose parameters as a python dict string"
+                },
+                "cellpose_use_gpu": {
+                    "type": "boolean",
+                    "description": "Run Cellpose on a GPU: use the pytorch/CUDA image, request an accelerator and pass `gpu` to Cellpose. If you're already using the `gpu` profile, this will be automatically set.",
+                    "help_text": "For platforms that cannot choose a profile per run, such as AWS Batch launchers that only pass parameters.",
+                    "fa_icon": "fas fa-microchip"
                 }
             },
             "fa_icon": "fas fa-tools"
