@@ -27,6 +27,8 @@ The pipeline is built using [Nextflow](https://www.nextflow.io/) and outputs the
 
 The `{sample}.zarr` directory contains a [SpatialData](https://spatialdata.scverse.org/en/stable/) object, where the `sample` name is either (i) specified by the samplesheet, or (ii) based on the name of the corresponding input directory.
 
+Polygon shapes such as the cell boundaries are written as spatially indexed [GeoParquet 1.1](https://geoparquet.org/releases/v1.1.0/): rows are sorted along a Hilbert curve and split into small row groups, with a `bbox` covering column whose statistics let a reader fetch only the cells in a region. SpatialData and GeoPandas read these files as usual (the order of the rows is the only difference).
+
 Refer to the [SpatialData docs](https://spatialdata.scverse.org/en/stable/) for usage details, or to the [documentation of `sopa` as a Python package](https://prism-oncology.github.io/sopa/). If you are not familiar with `SpatialData`, you can also use directly the extracted `AnnData` object (see below).
 
 ### Explorer directory

@@ -22,6 +22,8 @@ process REPORT {
 
     sopa report ${sdata_path} ${meta.explorer_dir}/analysis_summary.html
 
+    index_shapes.py ${sdata_path}
+
     rm -r ${sdata_path}/.sopa_cache || true # clean up cache if existing
     """
 }
